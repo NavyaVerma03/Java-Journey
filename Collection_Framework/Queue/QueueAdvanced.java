@@ -1,5 +1,5 @@
 // Write a Java program to process integers using a PriorityQueue in ascending order.
-package Collection_Framework.List;
+package Collection_Framework.Queue;
 
 import java.util.PriorityQueue;
 

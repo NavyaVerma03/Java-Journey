@@ -1,6 +1,6 @@
 // Write a Java program to implement a Queue using LinkedList.
 
-package Collection_Framework.List;
+package Collection_Framework.Queue;
 
 import java.util.LinkedList;
 import java.util.Queue;

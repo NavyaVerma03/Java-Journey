@@ -1,7 +1,7 @@
 
 // Write a Java program to reverse the first K elements of a Queue using Stack.
 
-package Collection_Framework.List;
+package Collection_Framework.Queue;
 
 import java.util.LinkedList;
 import java.util.Queue;
